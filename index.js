@@ -7,8 +7,9 @@ app.get('/', (req, res) => {
 });
 
 app.get('/about', (req, res) => {
-  res.send('This is the About Page');
+  res.json({ message: "This is the About Page" });
 });
+
 
 
 app.listen(port, () => {
